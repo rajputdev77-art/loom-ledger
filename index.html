@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom Ledger: certified handloom silk and pashmina, chosen with you live from Delhi</title>
+<meta name="description" content="Handwoven Banarasi and Kanjivaram silk sarees and Kashmir GI pashmina, each with a label you can check. Chosen with you on a free live video call from Delhi, delivered to the UK and UAE with duty and VAT included.">
+<meta property="og:title" content="Loom Ledger: handloom you can check">
+<meta property="og:description" content="Certified Banarasi, Kanjivaram and GI pashmina, chosen with you live from Delhi. Delivered to the UK and UAE, duty and VAT included.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rajputdev77-art.github.io/loom-ledger/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.card-img { position: relative; }
+.ill { position: absolute; left: .6rem; top: .6rem; background: rgba(255,255,255,.88); color: #3b302a; font-size: .72rem; padding: .15rem .5rem; letter-spacing: .02em; }
+.note-ill { font-size: .9rem; color: var(--ink-2); margin-top: .4rem; }
+#book form { display: grid; gap: .7rem; }
+#book label { display: grid; gap: .25rem; font-size: .9rem; }
+#book input, #book select, #book textarea { font: inherit; font-size: 16px; padding: .55rem .6rem; border: 1px solid var(--rule); background: #fff; color: #1f1a17; }
+#book .row { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
+#book .addr { font-size: .9rem; }
+#book .x { position: absolute; right: .8rem; top: .6rem; background: none; border: 0; font-size: 1.4rem; cursor: pointer; color: var(--ink); }
+#book { position: relative; }
+.trader { font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="wordmark" href="./">Loom <span>Ledger</span></a>
+  <nav aria-label="Main">
+    <a href="#edit">The edit</a>
+    <a href="#how">How it works</a>
+    <a href="#ledger">The ledger</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <div class="market" role="group" aria-label="Show prices for">
+    <button type="button" class="mkt is-on" data-mkt="uk" aria-pressed="true">UK £</button>
+    <button type="button" class="mkt" data-mkt="uae" aria-pressed="false">UAE AED</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Handloom you can check</p>
+    <h1>Chosen with you, live from Delhi. Duty and VAT included.</h1>
+    <p class="lede">Handwoven Banarasi and Kanjivaram silk, and Kashmir pashmina with its GI label. On a video call we show you the exact piece, label and all. You choose and pay; we buy it that day, stitch your blouse if you want, and send it insured to your door.</p>
+    <div class="cta-row">
+      <button type="button" class="btn primary js-book">Book a free 20-minute viewing</button>
+      <a class="btn ghost" href="#edit">See the edit</a>
+    </div>
+    <p class="fine">No obligation. Saturdays, UK morning and early afternoon (Delhi afternoon), or a time that suits you.</p>
+  </div>
+  <figure class="hero-art"><img src="img/hero-loom.svg" alt="Illustration of warp threads on a loom, a crimson and gold woven band and a blank label tag" width="1600" height="900"></figure>
+</section>
+
+<section class="proof-strip" aria-label="What every piece comes with">
+  <div><strong>Label you can check</strong><span>Silk Mark or GI number, shown live and written in your ledger</span></div>
+  <div><strong>0% UK duty</strong><span>On Indian textiles since July 2026. VAT is in our price</span></div>
+  <div><strong>About 7 to 10 days</strong><span>From your viewing to your door, insured all the way</span></div>
+  <div><strong>Never sold as handloom unless it is</strong><span>No power-loom, no copies of designer pieces</span></div>
+</section>
+
+<section id="edit" class="edit">
+  <div class="section-head">
+    <h2>The edit</h2>
+    <p>The kinds of pieces we source, with typical prices. Every real piece is one of one, so at your viewing we show what is available that week.</p>
+    <p class="note-ill">The pictures below are our own illustrations, not photographs of pieces for sale. You see the real pieces live on your call.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="card-img"><span class="ill">Illustration</span><img src="img/banarasi-katan.svg" alt="Illustration: crimson Banarasi katan silk with gold buti and a paisley pallu" loading="lazy" width="800" height="1000"></div>
+      <div class="card-body">
+        <p class="tag">Banarasi katan · Silk Mark</p>
+        <h3>Katan silk, zari buti</h3>
+        <p>Pure mulberry silk, handwoven, with a zari border and a rich pallu. For the wedding day or the reception.</p>
+        <p class="price" data-uk="Typically £825" data-uae="Typically AED 3,850">Typically £825</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-img"><span class="ill">Illustration</span><img src="img/kanjivaram.svg" alt="Illustration: emerald Kanjivaram silk with gold checks and a magenta temple border" loading="lazy" width="800" height="1000"></div>
+      <div class="card-body">
+        <p class="tag">Kanjivaram · Silk Mark</p>
+        <h3>Kanjivaram, temple border</h3>
+        <p>Pure silk and zari, often with a contrast border joined by hand. Heavy, lustrous, made to be handed down.</p>
+        <p class="price" data-uk="Typically £745" data-uae="Typically AED 3,450">Typically £745</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-img"><span class="ill">Illustration</span><img src="img/banarasi-kadhua.svg" alt="Illustration: midnight-blue Banarasi kadhua with a gold lattice" loading="lazy" width="800" height="1000"></div>
+      <div class="card-body">
+        <p class="tag">Banarasi kadhua · Silk Mark</p>
+        <h3>Kadhua, the slow weave</h3>
+        <p>Each motif is woven in by hand, one at a time, so the back is as neat as the front. The heirloom piece.</p>
+        <p class="price" data-uk="Typically £1,450" data-uae="Typically AED 6,750">Typically £1,450</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-img"><span class="ill">Illustration</span><img src="img/pashmina-plain.svg" alt="Illustration: natural undyed pashmina shawl with a hand-knotted fringe" loading="lazy" width="800" height="1000"></div>
+      <div class="card-body">
+        <p class="tag">Kashmir pashmina · GI label</p>
+        <h3>Plain pashmina</h3>
+        <p>Hand-spun and handwoven. Light enough to fold into a handbag, warm enough for a winter wedding.</p>
+        <p class="price" data-uk="Typically £525" data-uae="Typically AED 2,450">Typically £525</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-img"><span class="ill">Illustration</span><img src="img/pashmina-sozni.svg" alt="Illustration: ivory pashmina with a hand-embroidered paisley border" loading="lazy" width="800" height="1000"></div>
+      <div class="card-body">
+        <p class="tag">Kashmir pashmina · GI label</p>
+        <h3>Sozni-embroidered pashmina</h3>
+        <p>A GI pashmina with a needle-embroidered sozni border. A gift for the elders that gets worn, not stored.</p>
+        <p class="price" data-uk="Typically £895" data-uae="Typically AED 4,150">Typically £895</p>
+      </div>
+    </article>
+    <article class="card card-note">
+      <div class="card-body">
+        <p class="tag">Add-on</p>
+        <h3>Blouse stitched to your measurements</h3>
+        <p>Cut from the saree's own blouse piece by a tailor in Delhi. We send a measuring guide after your viewing. Fall and edging are always included, free.</p>
+        <p class="price" data-uk="£75" data-uae="AED 350">£75</p>
+        <p class="fine">Prices include insured delivery, duty and VAT to the UK (20%) or UAE (5%). The exact price of each piece is confirmed on your call.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><span class="n">1</span><h3>Tell us the occasion</h3><p>Whose wedding, which function, colours you love, a budget. Two lines are enough.</p></li>
+    <li><span class="n">2</span><h3>Live viewing, 20 minutes</h3><p>We show 4 to 6 pieces in daylight, close up on the weave and the back, with the label number read out.</p></li>
+    <li><span class="n">3</span><h3>You choose, then we buy</h3><p>Pay by card or bank transfer. We buy the piece that day. If it has gone, you get your money back the same day.</p></li>
+    <li><span class="n">4</span><h3>Checked, stitched, sent</h3><p>Fall and edging done, blouse stitched if you asked, filmed again before packing, sent insured with duty and VAT paid.</p></li>
+  </ol>
+</section>
+
+<section id="ledger" class="ledger">
+  <div class="ledger-text">
+    <h2>What "the ledger" is</h2>
+    <p>Every piece arrives with a card that says exactly what it is, so you can check it, and so can whoever wears it next.</p>
+    <ul>
+      <li><strong>Label number</strong>: the Silk Mark or GI label on the piece, with how to verify it yourself</li>
+      <li><strong>Source</strong>: a copy of the invoice from the emporium or certified seller we bought it from</li>
+      <li><strong>The weave</strong>: fibre, technique, zari type as stated by the source</li>
+      <li><strong>A short film</strong> of your piece, made before it was packed</li>
+      <li><strong>Care</strong>: how to store silk and pashmina so they last decades</li>
+    </ul>
+  </div>
+  <div class="ledger-card" aria-label="Example ledger card">
+    <p class="lc-title">Ledger · example</p>
+    <dl>
+      <dt>Piece</dt><dd>Banarasi katan silk saree</dd>
+      <dt>Label</dt><dd>Silk Mark no. ______</dd>
+      <dt>Weave</dt><dd>Handloom, pure mulberry silk</dd>
+      <dt>Zari</dt><dd>As stated by the source</dd>
+      <dt>Bought from</dt><dd>Certified seller, New Delhi (invoice enclosed)</dd>
+      <dt>Filmed</dt><dd>Before packing, link inside</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="promise">
+  <h2>What we will never do</h2>
+  <div class="promise-grid">
+    <p>Sell power-loom as handloom, or "pure" silk that isn't.</p>
+    <p>Copy a designer's piece, or use any other brand's name.</p>
+    <p>Show reviews we didn't receive, or say "only 2 left" to hurry you.</p>
+    <p>Take your money for a piece we haven't shown you live.</p>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <h2>Questions</h2>
+  <details><summary>Do I pay anything when it arrives?</summary><p>No. To the UK, duty on Indian textiles has been 0% since the India-UK trade agreement took effect in July 2026, and the 20% VAT is in our price. To the UAE, duty is 0% and the 5% VAT is in our price. If a courier ever asks you for a charge at the door, send us the receipt and we refund it.</p></details>
+  <details><summary>How do I know it is really handloom and really silk or pashmina?</summary><p>We only offer pieces that carry a Silk Mark label (pure silk) or the Kashmir pashmina GI label, which has its own serial number. We show the label on the call and write the number in your ledger so you can check it.</p></details>
+  <details><summary>What if it isn't what I saw on the call?</summary><p>If it arrives different from what we showed you, or the label doesn't verify, we refund you in full including return postage. You can also cancel within 14 days of delivery for any reason (stitched blouses excepted, as they are made to your measurements); return postage is then yours.</p></details>
+  <details><summary>How long does it take?</summary><p>About 7 to 10 days from your viewing to your door: we buy on the day, tailoring takes 2 to 5 days, and the courier 3 to 5.</p></details>
+  <details><summary>How do I pay?</summary><p>By card through a secure payment link, or by bank transfer in pounds or dirhams. You pay only after the viewing, once you have chosen.</p></details>
+  <details><summary>Do you ship to the US or Canada?</summary><p>Not yet. US duties on Indian clothing are changing; we will add the US and Canada once landed prices are certain.</p></details>
+  <details><summary>Who are you?</summary><p>Loom Ledger is run from New Delhi by Soul in Motion Private Limited, an Indian company. Every sale comes with an invoice from us and the source invoice for your piece.</p></details>
+</section>
+
+<section class="closing">
+  <h2>Have a wedding coming up?</h2>
+  <p>Tell us the date and the function. We will set up a viewing at a time that suits you.</p>
+  <button type="button" class="btn primary js-book">Book a free 20-minute viewing</button>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>Loom Ledger</strong> · Certified handloom, sourced in New Delhi, India.</p>
+  <p class="trader">Run by Soul in Motion Private Limited, New Delhi, India. Email: rajputdev77@gmail.com</p>
+  <p>Pictures on this page are original illustrations, not photographs of pieces for sale.</p>
+</footer>
+
+<dialog id="book" aria-labelledby="book-title">
+  <button type="button" class="x" aria-label="Close" id="bx">×</button>
+  <form id="bf">
+    <h2 id="book-title">Book a viewing</h2>
+    <label>Your name<input id="b-name" name="name" required autocomplete="name"></label>
+    <label>Occasion and date<input id="b-occ" name="occasion" placeholder="e.g. my sister's wedding, 14 March" required></label>
+    <label>Where you are<select id="b-where" name="where"><option>UK</option><option>UAE</option><option>Elsewhere</option></select></label>
+    <label>What you'd like to see<textarea id="b-want" name="want" rows="3" placeholder="Banarasi, Kanjivaram, pashmina; colours; rough budget"></textarea></label>
+    <label>Good times for a video call<input id="b-when" name="when" placeholder="e.g. Saturday 10-12 UK time"></label>
+    <div class="row">
+      <button class="btn primary" type="submit">Open in my email</button>
+    </div>
+    <p class="addr">This opens your own email with the details filled in; nothing is sent until you press send. Or write to <strong>rajputdev77@gmail.com</strong> <button type="button" class="btn ghost" id="bcopy">Copy address</button></p>
+  </form>
+</dialog>
+
+<script>
+{
+  const to = 'rajputdev77@gmail.com';
+  document.querySelectorAll('.mkt').forEach(b => b.addEventListener('click', () => {
+    const m = b.dataset.mkt;
+    document.querySelectorAll('.mkt').forEach(x => { const on = x === b; x.classList.toggle('is-on', on); x.setAttribute('aria-pressed', on); });
+    document.querySelectorAll('.price').forEach(p => { p.textContent = p.dataset[m]; });
+  }));
+  const dlg = document.getElementById('book');
+  document.querySelectorAll('.js-book').forEach(b => b.addEventListener('click', () => {
+    if (dlg.showModal) dlg.showModal(); else location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Loom Ledger viewing');
+  }));
+  document.getElementById('bx').addEventListener('click', () => dlg.close());
+  document.getElementById('bf').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const body = [
+      'Hello Loom Ledger,', '',
+      'Name: ' + v('b-name'),
+      'Occasion and date: ' + v('b-occ'),
+      'Where I am: ' + v('b-where'),
+      'What I would like to see: ' + v('b-want'),
+      'Good times for a video call: ' + v('b-when'), '', 'Thank you'
+    ].join('\n');
+    location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Loom Ledger viewing: ' + v('b-occ')) + '&body=' + encodeURIComponent(body);
+  });
+  document.getElementById('bcopy').addEventListener('click', async e => {
+    try { await navigator.clipboard.writeText(to); e.target.textContent = 'Copied'; } catch (err) { e.target.textContent = to; }
+  });
+}
+</script>
+</body>
+</html>
