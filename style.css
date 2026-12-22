@@ -72,13 +72,13 @@ section { scroll-margin-top: 90px; }
 .card-body h3 a { text-decoration: none; }
 .card-body h3 a:hover { color: var(--maroon); }
 .card-body p { font-size: .95rem; color: var(--ink-2); }
-.tag { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem !important; color: var(--gold) !important; font-weight: 600; margin-bottom: .4rem; }
+.tag { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem !important; color: #7A5A17 !important; font-weight: 600; margin-bottom: .4rem; }
 .price { margin-top: auto; margin-bottom: 0; font-family: var(--serif); font-size: 1.5rem !important; color: var(--ink) !important; }
 .card-note { background: var(--paper-2); justify-content: center; }
 
 .steps { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 .steps li { border-top: 2px solid var(--maroon); padding-top: 1rem; }
-.steps .n { font-family: var(--serif); font-size: 2.2rem; color: var(--gold); line-height: 1; }
+.steps .n { font-family: var(--serif); font-size: 2.2rem; color: #7A5A17; line-height: 1; }
 .steps h3 { margin-top: .5rem; font-size: 1.3rem; }
 .steps p { color: var(--ink-2); font-size: .95rem; }
 
