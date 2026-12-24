@@ -1,0 +1,17 @@
+:root{--ink:#2a1a16;--soft:#6b564c;--rule:#dccfc0;--mad:#7d2a28}
+*{box-sizing:border-box}html{background:#fff;color:var(--ink);font:400 1.08rem/1.65 Inter,system-ui,sans-serif}body{margin:0;overflow-x:clip}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04;text-wrap:balance;margin:0}
+h1{font-size:clamp(3.3rem,8.2vw,8rem)}h2{font-size:clamp(2.1rem,3.8vw,3.4rem);margin-bottom:1.1rem}
+a{color:var(--mad);text-underline-offset:.2em}p{margin:0 0 1.1rem;max-width:34rem}
+.fly{position:relative;height:100vh;height:100svh;min-height:560px;padding:clamp(1.4rem,5vw,4.5rem);overflow:clip}
+.fly .for{color:var(--mad);margin-bottom:1rem}.fly h1{max-width:5.2em}
+.fly video{position:absolute;right:-4vw;top:50%;translate:0 -50%;height:112%;aspect-ratio:1;mix-blend-mode:multiply;pointer-events:none}
+section{padding:clamp(3.5rem,11vh,7.5rem) clamp(1.4rem,5vw,4.5rem)}.note{padding-left:clamp(1.4rem,38vw,46rem)}
+.touch{padding-left:0;padding-right:0}.touch h2,.touch .fine{margin-left:clamp(1.4rem,5vw,4.5rem);margin-right:1.4rem}.touch h2{margin-bottom:1.6rem}
+#stitch{display:block;width:100%;height:78vh;height:78svh;background:#cbb79a;touch-action:pan-y;cursor:none}.touch .fine{margin-top:1rem}
+.pieces{list-style:none;padding:0;margin:2rem 0 1.4rem}.pieces li{display:grid;grid-template-columns:1fr auto;gap:.3rem 2rem;align-items:baseline;border-top:1px solid var(--rule);padding:1.3rem 0}.pieces li:last-child{border-bottom:1px solid var(--rule)}
+.pn,.pt{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.45rem,2.4vw,2.1rem);line-height:1.15;font-weight:600}.pt{font-variant-numeric:lining-nums tabular-nums}
+.pd{grid-column:1/-1;margin:0;max-width:none;color:var(--soft)}.fine{font-size:.92rem;color:var(--soft)}
+.ask{background:var(--mad);color:#fdf3e4}.ask .fine{color:#f1d9c2;margin:0}.btn{display:inline-block;background:#fdf3e4;color:#5e1c1b;font-weight:600;text-decoration:none;padding:1rem 1.6rem;border-radius:3px;margin:.5rem 0 1rem}.btn:hover{background:#fff}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}footer{padding:1.6rem clamp(1.4rem,5vw,4.5rem) 2.6rem;font-size:.92rem;color:var(--soft)}
+@media(max-width:820px){.fly{min-height:0;padding:1.6rem 1.35rem}.fly h1{font-size:3.5rem}.fly video{right:auto;left:50%;top:auto;bottom:-3%;translate:-50% 0;height:auto;width:128%}.note{padding-left:1.35rem}section{padding-inline:1.35rem}#stitch{height:66vh;height:66svh}}
